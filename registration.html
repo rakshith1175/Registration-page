@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF=8">
+    <meta name="viewpoint" content="width=device-width,initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<title>Program-1 Event Registration</title>
+<body>
+    <div class="container">
+        <h1>Event Registration Form</h1>
+        <form id="registrationform">
+            <label>Student Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+           
+            <label>Email id</label>
+            <input type="text" id="email" placeholder="Enter your email" required>
+            
+            <label>Roll no</label>
+            <input type="text" id="roll" placeholder="Enter your Roll no." required>
+
+            <label>Mobile no</label>
+            <input type="tel" id="number" placeholder="Enter your mobile no." required>
+            
+            <label>Dept</label>
+            <select id="Dept">
+                <option>CSE</option>
+                <option>AIML</option>
+                <option>ECE</option>
+                <option>EEE</option>
+            </select>
+
+            <label>Gender</label>
+            <div class="gender">
+                <input type="radio" name="gender">Female
+                <input type="radio" name="gender">Male
+                <input type="radio" name="gender">Other
+            </div>
+            <label>Choose Event</label>
+            <select id="event">
+                <option>Hackathon</option>
+                <option>Quiz</option>
+                <option>Presentation</option>
+                <option>Workshop</option>
+                <option>Non Technical</option>
+            </select>
+
+            <button type="submit">Register</button>
+            </form>
+            <p id="message"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
